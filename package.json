@@ -1,0 +1,9 @@
+{
+  "name": "jarvis-ai-pwa",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {"dev": "concurrently \"vite --host 0.0.0.0\" \"npm:server\"", "server": "node server/index.js", "build": "tsc -b && vite build", "preview": "vite preview --host 0.0.0.0", "start": "node server/index.js"},
+  "dependencies": {"@vitejs/plugin-react": "latest", "vite": "latest", "typescript": "latest", "react": "latest", "react-dom": "latest", "lucide-react": "latest", "framer-motion": "latest", "idb": "latest", "express": "latest", "cors": "latest", "dotenv": "latest", "helmet": "latest", "express-rate-limit": "latest", "zod": "latest"},
+  "devDependencies": {"concurrently": "latest", "@types/react": "latest", "@types/react-dom": "latest", "@types/node": "latest"}
+}
